@@ -1,0 +1,25 @@
+{
+  "name": "contacts-app",
+  "version": "1.0.0",
+  "description": "Програма для зберігання контактів (ім'я, прізвище, телефон, email) з використанням localStorage, модулів import/export та Parcel.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "keywords": [
+    "contacts",
+    "localStorage",
+    "parcel",
+    "javascript",
+    "gh-pages"
+  ],
+  "author": "Роман Полюга",
+  "license": "MIT",
+  "devDependencies": {
+    "gh-pages": "^6.2.0",
+    "parcel": "^2.13.3"
+  },
+  "homepage": "https://твій-логін.github.io/contacts-app"
+}
